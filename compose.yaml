@@ -282,7 +282,7 @@ services:
   # --- optional: Kafka UI (--profile tools) -----------------------------------------------
   kafka-ui:
     <<: *logging
-    image: kafbat/kafka-ui:v1.5.0
+    image: kafbat/kafka-ui:v1.5.1
     profiles: [tools]
     environment:
       KAFKA_CLUSTERS_0_NAME: local
